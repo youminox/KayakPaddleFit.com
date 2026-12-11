@@ -3,6 +3,7 @@ import { getAllArticleIndex } from "@/lib/articles";
 import { CLUSTERS, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
+export const dynamicParams = false;
 
 const CHUNK_SIZE = 500;
 
